@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Abubakr 👋
+Flutter & Android developer from Gaza, Palestine.
+I build Arabic-first, offline-first mobile apps for small businesses and communities.
 
-<!--
-**abwbkralmrnkh63-stack/abwbkralmrnkh63-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I build
+- Shop and debt management apps: customers, sales, inventory, receipts
+- Local-first apps with SQLite, backups and PDF/CSV export
+- Islamic utility apps (Azkar, Quran)
 
-Here are some ideas to get you started:
+## Tech
+Flutter · Dart · Java · Android Studio · SQLite · Supabase · Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured work
+- [Daftar Hisabi](https://github.com/abwbkralmrnkh63-stack/Mobile-Apps-portfolio): Arabic shop management app that works fully offline. Coming soon to Google Play.
+- Flutter Developer at TechNest, Gaza
+
+## Work with me
+Open for freelance projects: Flutter and Android apps, UI fixes, offline sync.
+LinkedIn: Abubakr Almorankh
