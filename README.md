@@ -5,10 +5,9 @@ I build Arabic-first, offline-first mobile apps for small businesses and communi
 ## What I build
 - Shop and debt management apps: customers, sales, inventory, receipts
 - Local-first apps with SQLite, backups and PDF/CSV export
-- Islamic utility apps (Azkar, Quran)
 
 ## Tech
-Flutter · Dart · Java · Android Studio · SQLite · Supabase · Git
+Flutter · Dart · Java · Android Studio · Firebase · SQLite · Supabase · Git
 
 ## Featured work
 - [Daftar Hisabi](https://github.com/abwbkralmrnkh63-stack/Mobile-Apps-portfolio): Arabic shop management app that works fully offline. Coming soon to Google Play.
@@ -16,4 +15,4 @@ Flutter · Dart · Java · Android Studio · SQLite · Supabase · Git
 
 ## Work with me
 Open for freelance projects: Flutter and Android apps, UI fixes, offline sync.
-LinkedIn: Abubakr Almorankh
+LinkedIn: [Abubakr Almorankh](https://www.linkedin.com/in/abubakr-almorankh/)
